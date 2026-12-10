@@ -1,0 +1,44 @@
+# PapaThemes Widgets for BigCommerce Page Builder Documentation
+
+> PapaThemes widgets and AI widgets for BigCommerce Page Builder. Welcome to the official documentation for PapaThemes BigCommerce Widgets.
+
+Official documentation by PapaThemes. Product page: https://papathemes.com/papathemes-ai-widgets-for-bigcommerce-page-builder/
+
+## Documentation
+
+- [PapaThemes Widgets Documentation](https://bc-widgets-docs.papathemes.com/): Welcome to the official documentation for PapaThemes BigCommerce Widgets.
+- [Accordion](https://bc-widgets-docs.papathemes.com/accordion/): The Accordion widget shows a list of expandable, collapsible sections. Shoppers click a heading to reveal or hide the content underneath. Use it for FAQs, product details, shipping and returns info, o
+- [AI HTML Widget](https://bc-widgets-docs.papathemes.com/ai-html-widget/): The AI HTML Widget is your personal design assistant inside BigCommerce Page Builder. Instead of hunting for the right widget or hiring a developer, you simply describe the section you want — a hero b
+- [Callout Icons](https://bc-widgets-docs.papathemes.com/callout-icons/): Show a row of icons, each with an optional heading and short text, to highlight your store's key features or services — such as free shipping, fast support, secure checkout, or easy returns. You can c
+- [Category Icons](https://bc-widgets-docs.papathemes.com/category-icons/): Display a row of category tabs, each with its own icon. When a shopper clicks a tab, the products from that category load right below. You control which product details appear, the icons, colors, typo
+- [What's New](https://bc-widgets-docs.papathemes.com/changelog/): Release notes for PapaThemes BigCommerce Widgets. Newest changes first.
+- [Chiara Carousel](https://bc-widgets-docs.papathemes.com/chiara-carousel/): Create a rotating carousel of images. It is ideal for brand logos, promotional banners, or any set of slides that link to pages on your store. Each slide is fully customizable and the carousel adapts 
+- [Chiara Flex Banners](https://bc-widgets-docs.papathemes.com/chiara-flex-banners/): Display a set of banners arranged in a flexible grid. Each banner can have a heading, a background image, an optional overlay image, and a link. You can turn on a subtle mouse-move effect, fine-tune s
+- [CKEditor](https://bc-widgets-docs.papathemes.com/ckeditor/): The Rich Text Editor widget lets you write and format content directly on your page using a familiar visual editor. Add headings, bold and italic text, lists, links, images, and tables without any cod
+- [Customer Reviews](https://bc-widgets-docs.papathemes.com/customer-reviews/): Showcase customer testimonials in an attractive, scrollable carousel. Each review can display an avatar, the reviewer's name, a title, the review text, a star rating, and a date — a great way to build
+- [Dinosaur Coupons](https://bc-widgets-docs.papathemes.com/dinosaur-coupons/): Display a row of eye-catching coupon tickets on any page. Each ticket can show a title and a short description, and you can give each one a coupon code or a link. When used with the Dinosaur theme, cl
+- [Dinosaur Product Tags](https://bc-widgets-docs.papathemes.com/dinosaur-product-tags/): Place interactive tags on top of any image and link each one to a product. When a shopper clicks a tag, a small product card pops up with the price, rating, an add-to-cart button, and a link to the fu
+- [Banner Carousel](https://bc-widgets-docs.papathemes.com/eyeva-banner-carousel/): Show a scrolling row of promotional banners, each with its own image, link, and call-to-action button. You control how many banners appear per row on desktop, tablet, and mobile, making it ideal for c
+- [Glasses Leaderboard](https://bc-widgets-docs.papathemes.com/eyeva-glasses-leaderboard/): Show a wide, eye-catching banner that pairs an image or short video with a heading, text, and up to three buttons. Great for promoting a featured collection, a sale, or a call to action near the top o
+- [Hero Carousel](https://bc-widgets-docs.papathemes.com/eyeva-hero-carousel/): A large, attention-grabbing banner carousel for the top of your homepage or any page. Each slide can show an image (with a separate mobile image), an optional background video, a heading, a descriptio
+- [Sofas](https://bc-widgets-docs.papathemes.com/eyeva-sofas-perfect-piece/): Highlight one or more featured pieces side by side, each with an image, a heading, a short description, and up to five small info boxes (an icon plus a line of text). It's ideal for spotlighting colle
+- [Sofas](https://bc-widgets-docs.papathemes.com/eyeva-sofas-policies/): Display a neat row of store policies — like safe delivery, easy returns, or warranty — each shown with an icon and a short line of text. It's a quick way to build shopper trust on your home page or pr
+- [Flex Banners](https://bc-widgets-docs.papathemes.com/flex-banners/): Display a group of banners side by side, either as a flexible grid or a sliding carousel. Each banner can show an image or video with an optional heading, description, and button — perfect for promoti
+- [Footer Links](https://bc-widgets-docs.papathemes.com/footer-links/): Add a tidy list of custom links to your store's footer. You type each link's text right on the page, and the widget automatically tidies up relative links so they point to the right place. Perfect for
+- [Getting Started](https://bc-widgets-docs.papathemes.com/getting-started/): This guide walks you through everything you need to start using PapaThemes Widgets: install the app, turn on the widgets you want, then drag, drop, and configure them in Page Builder. No coding requir
+- [Image Gallery](https://bc-widgets-docs.papathemes.com/image-gallery/): The Image Gallery widget shows your images in a responsive grid. Shoppers can zoom an image in a full-screen lightbox, download it, and share it to Facebook, Twitter, or Pinterest. Use it for lookbook
+- [Leaderboard Banner](https://bc-widgets-docs.papathemes.com/leaderboard-banner/): Display one wide, eye-catching banner with an image alongside a heading, description, and call-to-action button. It is ideal for sale announcements, seasonal campaigns, or highlighting a key collectio
+- [Products Feed](https://bc-widgets-docs.papathemes.com/products-feed/): Display a list of products pulled from any category or page on your store. Choose a grid or carousel layout, pick a sort order, and set how many products to show. Great for "New Arrivals", "Best Selle
+- [Responsive](https://bc-widgets-docs.papathemes.com/responsive/): The Responsive widget controls whether the content that follows it is shown or hidden, based on the visitor's screen size and (optionally) whether they're logged in. Drop it on the page just before th
+- [Section Templates Gallery](https://bc-widgets-docs.papathemes.com/section-templates/): The AI HTML Widget comes with a growing library of ready-made section templates you can add to your BigCommerce store with a single click. Pick a template, drop it onto your page, then use the AI assi
+- [Credit Promotion System Design](https://bc-widgets-docs.papathemes.com/plans/2026-03-02-credit-promo-design/): One-time free credit gift for all users (old + new). Extensible for future promotions. Controlled via environment variables. Grant happens on /load (when user opens admin app).
+- [Credit Promotion System — Implementation Plan](https://bc-widgets-docs.papathemes.com/plans/2026-03-02-credit-promo-plan/): For Claude: REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
+- [Compact Conversation Feature](https://bc-widgets-docs.papathemes.com/plans/compact-conversation-requirements/): As conversations grow longer, every subsequent message re-sends the entire conversation history to the Claude API. On a 20-message conversation, the input tokens can reach 100K+, costing the merchant 
+- [AI HTML Widget — Visual Editor Implementation Plan](https://bc-widgets-docs.papathemes.com/superpowers/plans/2026-05-25-ai-html-visual-editor/): For agentic workers: REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (- [ ]) syntax
+- [Error Fixes Design — 2026-04-18](https://bc-widgets-docs.papathemes.com/superpowers/specs/2026-04-18-error-fixes-design/): Three targeted bug fixes identified from the MongoDB ErrorLog digest:
+- [AI HTML Widget — Visual Editor (WYSIWYG in Page Builder)](https://bc-widgets-docs.papathemes.com/superpowers/specs/2026-05-25-ai-html-visual-editor-design/): Date: 2026-05-25 Status: Design — awaiting implementation plan Component: AI HTML Generator | PapaThemes widget
+
+## Optional
+
+- [PapaThemes](https://papathemes.com/): BigCommerce and nopCommerce themes, apps and customization services
+- [Contact PapaThemes](https://papathemes.com/contact-us/)
